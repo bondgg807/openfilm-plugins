@@ -1,0 +1,23 @@
+{
+  "icon": "palette",
+  "title": {
+    "en": "Style library",
+    "zh-CN": "风格库"
+  },
+  "summary": {
+    "en": "Hand-picked style references (images/video), each with its own note: color, layout, how it moves. AI reads them directly — no rule tables.",
+    "zh-CN": "手动攒的风格参考（图片/视频），每张图单独写注释：颜色、排布、怎么动。AI 直接读图，不走规则表。"
+  },
+  "about": "a library of hand-curated style references (images/video + per-reference notes), read directly by AI instead of rule tables",
+  "category": "material",
+  "tab": {
+    "icon": "palette",
+    "title": {
+      "en": "Style library",
+      "zh-CN": "风格库"
+    }
+  },
+  "on": true,
+  "skills": [],
+  "requires": []
+}

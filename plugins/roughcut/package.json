@@ -1,0 +1,8 @@
+{
+  "name": "openfilm-roughcut",
+  "private": true,
+  "browser": "ui.js",
+  "bin": {
+    "roughcut": "roughcut.mjs"
+  }
+}

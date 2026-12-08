@@ -1,0 +1,5 @@
+{
+  "name": "openfilm-style-library",
+  "private": true,
+  "browser": "ui.js"
+}

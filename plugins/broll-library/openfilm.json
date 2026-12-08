@@ -1,0 +1,23 @@
+{
+  "icon": "folder",
+  "title": {
+    "en": "B-roll library",
+    "zh-CN": "素材库"
+  },
+  "summary": {
+    "en": "A shared folder of B-roll material: analyzed once by AI, picked by script when matching B-roll to a voice-over.",
+    "zh-CN": "跨项目共用的 B 素材文件夹：AI 看关键帧写好描述，配 B 素材时按这些描述挑。"
+  },
+  "about": "a shared library of B-roll material, analyzed once and reused across projects",
+  "category": "material",
+  "tab": {
+    "icon": "folder",
+    "title": {
+      "en": "B-roll library",
+      "zh-CN": "素材库"
+    }
+  },
+  "on": true,
+  "skills": [],
+  "requires": []
+}

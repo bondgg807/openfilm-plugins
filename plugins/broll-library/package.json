@@ -1,0 +1,5 @@
+{
+  "name": "openfilm-broll-library",
+  "private": true,
+  "browser": "ui.js"
+}

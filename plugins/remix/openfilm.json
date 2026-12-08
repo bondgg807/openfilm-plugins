@@ -1,0 +1,28 @@
+{
+  "icon": "shuffle",
+  "title": {
+    "en": "Remix",
+    "zh-CN": "混剪"
+  },
+  "summary": {
+    "en": "Splice 3-4 talking-head takes into one: opening, teacher intro, product intro, ending — one continuous run from each, from four different source videos.",
+    "zh-CN": "把几条口播素材拼成一条：开头、介绍老师、介绍产品、结尾各一段连续的话，分别来自四条不同的原始视频。"
+  },
+  "about": "splicing several talking-head takes into one by fixed narrative role (opening/teacher/product/ending)",
+  "category": "edit",
+  "tab": {
+    "icon": "shuffle",
+    "title": {
+      "en": "Remix",
+      "zh-CN": "混剪"
+    }
+  },
+  "on": true,
+  "skills": [
+    "remix"
+  ],
+  "requires": [
+    "film",
+    "media"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "openfilm-remix",
+  "private": true,
+  "browser": "ui.js"
+}

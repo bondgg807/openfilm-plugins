@@ -1,0 +1,28 @@
+{
+  "icon": "scissors",
+  "title": {
+    "en": "Rough cut",
+    "zh-CN": "粗剪"
+  },
+  "summary": {
+    "en": "Rough-cut a talking-head video by its transcript: drop retakes, fillers and chatter, tighten the breath gaps.",
+    "zh-CN": "按转写粗剪口播视频：删重读、口头语和现场杂话，压短气口停顿。"
+  },
+  "about": "rough-cutting a talking-head video from its transcript",
+  "category": "edit",
+  "tab": {
+    "icon": "scissors",
+    "title": {
+      "en": "Rough cut",
+      "zh-CN": "粗剪"
+    }
+  },
+  "on": true,
+  "skills": [
+    "roughcut"
+  ],
+  "requires": [
+    "film",
+    "media"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "python": "/path/to/venv-with-funasr/bin/python",
+  "models": "/path/to/.cache/modelscope",
+  "broll": { "agent": "codex" },
+  "v": { "agent": "codex" }
+}

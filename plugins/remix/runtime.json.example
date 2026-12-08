@@ -1,0 +1,6 @@
+{
+  "python": "C:/path/to/venv-with-funasr/Scripts/python.exe",
+  "models": "C:/Users/you/.cache/modelscope",
+  "agent": "codex",
+  "model": "gpt-5.6-sol"
+}
